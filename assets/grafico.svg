@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img">
+<rect width="760" height="420" rx="24" fill="#0b1120"/>
+<text x="36" y="52" font-family="sans-serif" font-size="28" font-weight="700" fill="#f1f5f9">ARA 1663 — Forensic Science Notebook</text>
+<text x="36" y="118" font-family="sans-serif" font-size="17" fill="#cbd5e1">Reliability index</text>
+<rect x="36" y="126" width="363.95" height="26" rx="13" fill="#f472b6"/>
+<text x="411.95" y="145" font-family="sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">70.53</text>
+<text x="36" y="194" font-family="sans-serif" font-size="17" fill="#cbd5e1">Missing custody steps</text>
+<rect x="36" y="202" width="5.16" height="26" rx="13" fill="#f472b6"/>
+<text x="53.16" y="221" font-family="sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">1.00</text>
+<text x="36" y="270" font-family="sans-serif" font-size="17" fill="#cbd5e1">Chain completeness (%)</text>
+<rect x="36" y="278" width="430.00" height="26" rx="13" fill="#f472b6"/>
+<text x="478.00" y="297" font-family="sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">83.33</text>
+<text x="36" y="346" font-family="sans-serif" font-size="17" fill="#cbd5e1">Score</text>
+<rect x="36" y="354" width="363.95" height="26" rx="13" fill="#f472b6"/>
+<text x="411.95" y="373" font-family="sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">70.53</text>
+</svg>
